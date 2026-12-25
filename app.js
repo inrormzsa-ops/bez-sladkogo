@@ -1,6 +1,6 @@
 {
 // Забег: пишем через вебхук Make, читаем прямо из Гугл Таблицы. Пустой HOOK скрывает забег.
-const HOOK = ''; // включить: адрес вебхука Make
+const HOOK = 'https://hook.eu1.make.com/piiv5nxi314cyzu6mx67ez2pnri3mla0';
 const SHEET = 'https://docs.google.com/spreadsheets/d/1rn605GAXi6DeSxhc0K2UdcLI4DGnaibHklcKNlxU7wY/gviz/tq';
 const POLL = 20000, DB = !!HOOK;
 const KEY = 'bez-sladkogo-v1', DAYS = 10, WAIT = 180000;
